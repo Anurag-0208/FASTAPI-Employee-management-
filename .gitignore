@@ -1,0 +1,12 @@
+# Virtual environment
+myenv/
+venv/
+.env
+
+# Database
+*.db
+site.db
+
+# Python cache
+__pycache__/
+*.pyc
